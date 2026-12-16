@@ -1,0 +1,31 @@
+
+project:
+  type: website 
+project:
+  type: website
+  output-dir: docs
+
+
+website:
+  title: "Bryce's Website"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: Phototography and Travel
+      - href: Conservation.qmd
+        text: Projects
+
+format:
+  html:
+    theme:
+      - minty
+      - brand
+      - flatly
+    css: styles.css
+    toc: true
+
+editor: visual
+
+

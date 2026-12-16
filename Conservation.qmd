@@ -1,0 +1,49 @@
+---
+title: "Conservation"
+---
+
+\*Information for most projects is vague because of copyright issues and or projects that are still ongoing. My highlights and interesting facts that I learned about are discussed.
+
+# New York State Parks
+
+While in undergrad, I had an internship with the New York State Parks. While there, I worked on a few different projects. Those projects included tracking peregrine falcons, trail camera maintenance, trail maintenance, and invasive plant management. Below are descriptions of the two coolest projects that I had the most fun working on.
+
+# Peregrine Falcon Tracking
+
+For this project, we were assigned to go out and monitor two separate families that nested in Taughannock Falls State Park. While monitoring, we recorded interactions with turkey vultures, as well as their behavior. This was a fun project to work on. Unfortunately, the project could not be finished because turkey vultures got to the nest, which caused the falcons to leave the nest.
+
+Warning: The video below is a graphic video of a peregrine falcon feeding on a bird that I got on camera.
+
+![](images/IMG_9679%202.heic)
+
+![](images/IMG_9673.MOV)
+
+# Trail Camera Work
+
+For this project, I again worked with the New York State Parks. For this project, I was in charge of managing a series of four cameras in a biodiverse hot spot in Ithaca, New York. This data would then be collected and sent off to the State to track wildlife populations. I saw a lot of interesting animals. The two coolest animals that I saw were a black bear and a coyote. This project has been running for more than 20 years and still is in operation today.
+
+![](images/IMG_0007%202.MOV)
+
+# Round River Conservation
+
+My junior year at Ithaca College, I studied abroad in Chilean Patagonia with a conservation based program called Round River. While down there, our group focused on four different conservation projects. The first project was guanaco counting in Valley Chacabuco in Patagonia National Park. The second was a restoration of a highway median with native plants in Rio Tranquillo. The third project was a population estimate of woodpeckers in Valley Jeinimeni, and the final one was conducting two days of lessons for local elementary school students in a nearby town. The program specialized in getting students hands-on field experience with conservation practices and also helped us to gain crucial leadership skills by co-leading projects. The guanaco project, by far, was my favorite, so I will be talking about that project.
+
+# Valley Chacabuco
+
+![](images/IMG_6134.jpeg){width="375"}
+
+While in Patagonia, I got to work in Patagonia National Park. We spent a long time working in Valley Chacabuco on transects to find and help the Chilean government get population estimates for guanacos. Guanacos are considered a keystone species to the Patagonian environment, because they consume enough greenery to affect plant overgrowth and help to control soil erosion. While there, we conducted two transects per group per day. Additionally, we had students from a local school come out and volunteer to learn about their local environment and how animals like the guanaco are important to the local ecosystem.
+
+![](images/IMG_5915.MOV)
+
+While we were working on this project, the park rangers showed us an interesting pattern of the guanacos coming down to the national park main lodge and spending the night there. They did this because it would keep them safe from pumas, which are a predator of the guanaco. The pumas do not approach humans that closely and would stay away from the lodge (video above). Another interesting fact about guanacos is that they take dust showers by rubbing themselves in the dirt (below). Additionally, guanacos also travel in herds and when they used the bathroom, they would all go on one giant pile. This was fascinating to me, because I did not expect another animal to have such sophisticated hygiene practices.
+
+![](images/IMG_5982.JPG){width="430"}
+
+# Favorite Project From Class This Semester
+
+My favorite project that I got to work on this semester was the geospatial mapping assignment. I enjoyed this the most, because I got to map a Strava route from a bike adventure into Canada. Specifically, I hope to use this skill to map more adventures and better understand the environment around me.
+
+Image from the geospatial mapping assignment is below.
+
+![](images/Bryce_Martin_Map-01.png)

@@ -1,0 +1,168 @@
+---
+title: Phototography and Travel
+---
+
+```{r echo=FALSE, message=FALSE}
+library(maps)
+library(highcharter)
+library(dplyr)
+dat <- iso3166
+dat <- rename(dat, "iso-a3" = a3)
+countries_visited <- c("USA", "FRA", "ESP", "KAZ","CAN", "CHL", "CRI", "ARG", "ISL")
+dat$visited <- ifelse(dat$'iso-a3' %in% countries_visited, 1, 0)
+hcmap(
+  map = "custom/world-highres3", 
+  data = dat, 
+  joinBy = "iso-a3",
+  value = "visited")
+
+```
+
+The above image shows which countries I have been to thus far. I have been to countries on four continents. My goal is to visit Africa, Australia, and Antarctica before I am 30, so I can say I have been to every continent on the globe.
+
+Countries that are colored in blue indicate visited. White indicates not visited yet.
+
+**North America**
+
+Countries: United States, Canada, and Costa Rica
+
+```{r echo=FALSE, message=FALSE}
+library(maps)
+library(highcharter)
+library(dplyr)
+dat <- iso3166
+dat <- rename(dat, "iso-a3" = a3)
+countries_visited <- c("USA", "CAN", "CRI")
+dat$visited <- ifelse(dat$'iso-a3' %in% countries_visited, 1, 0)
+hcmap(
+  map = "custom/north-america", 
+  data = dat, 
+  joinBy = "iso-a3",
+  value = "visited")
+
+```
+
+1.  Sequoia Kings National Park, California. This was from one of many trips to California in 2022.
+
+    ![](images/IMG_5798.jpeg){width="566"}
+
+2.  Rocky Mountain National Park, Colorado (Practically in our own backyard!)
+
+![](images/IMG_0453.jpeg)
+
+3.  Yellowstone Falls, Yellowstone National Park, Wyoming- This was taken during a trip to the Grand Tetons and Yellowstone with one of my good friends in 2026.
+
+![](images/IMG_1940-2.JPG)
+
+4.  Going to the Sun Road, Glacier National Park, Montana. This was taken during a bike touring trip through Glacier National Park and up into Canada in 2023.
+
+![](images/GPTempDownload-2.JPG)
+
+5.  Rockies, Colorado- This was taken while hiking Grey's and Torrey's Peaks in summer of 2026.
+
+    ![](images/IMG_9189.JPG)
+
+# **South America**
+
+Countries: Chile and Argentina
+
+```{r echo=FALSE, message=FALSE}
+library(maps)
+library(highcharter)
+library(dplyr)
+dat <- iso3166
+dat <- rename(dat, "iso-a3" = a3)
+countries_visited <- c("CHL", "ARG")
+dat$visited <- ifelse(dat$'iso-a3' %in% countries_visited, 1, 0)
+hcmap(
+  map = "custom/south-america", 
+  data = dat, 
+  joinBy = "iso-a3",
+  value = "visited")
+```
+
+1.  Glacier Callequeo, Aysen, Chile - Shot while backpacking in Chile, 2024![](images/IMG_5697.jpeg)
+
+2.  Icefield, Chile- the view from 1000 yards from our campsite. At night, one could hear the glacier moving and cracking down the mountain.
+
+    ![](images/IMG_5832.jpeg)
+
+3.  Chile Chico, Chile- A waterfall near Chile Chico
+
+    ![](images/IMG_5465.jpeg)
+
+4.  Marble Caves in Pureto Guadal- One of many photos from the marble caves in Chile
+
+    ![](images/GPTempDownload-3.JPG)
+
+5.  Border of Chile and Argentina, Patagonia National Park- shot while working on a transect for Guanaco in Valley Chacabucco, Patagonia National Park.
+
+    ![](images/IMG_6134.jpeg)
+
+# **Europe**
+
+Countries: Spain, France, and Iceland
+
+```{r echo=FALSE, message=FALSE}
+library(maps)
+library(highcharter)
+library(dplyr)
+dat <- iso3166
+dat <- rename(dat, "iso-a3" = a3)
+countries_visited <- c("ESP", "FRA", "ISL")
+dat$visited <- ifelse(dat$'iso-a3' %in% countries_visited, 1, 0)
+hcmap(
+  map = "custom/europe", 
+  data = dat, 
+  joinBy = "iso-a3",
+  value = "visited")
+```
+
+1.  Barcelona, Spain- This was taken on a solo backpacking trip from Barcelona, Spain to Paris, France, 2026. - Location: Barcelona
+
+    ![](images/IMG_7752.JPG)
+
+2.  Notre Dame, Paris, France-This was taken on a solo backpacking trip from Barcelona, Spain to Paris, France, 2026.
+
+    ![](images/IMG_8387.JPG)
+
+3.  La Segrada De Familia, Barcelona, Spain-This was taken on a solo backpacking trip from Barcelona, Spain to Paris France, 2026.
+
+    ![](images/IMG_8099.JPG)
+
+4.  Iceland- Taken on a backpacking trip through Iceland with my parents.
+
+    ![](images/IMG_3039.JPG)
+
+5.  Arc De Triumph, Paris-This was taken on a solo backpacking trip from Barcelona, Spain to Paris, France, 2026.
+
+    ![](images/IMG_1033.jpeg)
+
+# **Asia**
+
+Countries: Kazakhstan
+
+```{r echo=FALSE, message=FALSE}
+library(maps)
+library(highcharter)
+library(dplyr)
+dat <- iso3166
+dat <- rename(dat, "iso-a3" = a3)
+countries_visited <- c("KAZ")
+dat$visited <- ifelse(dat$'iso-a3' %in% countries_visited, 1, 0)
+hcmap(
+  map = "custom/asia", 
+  data = dat, 
+  joinBy = "iso-a3",
+  value = "visited")
+```
+
+I was born in Kazakhstan and came to American when I was young. The only pictures I have are from when I was very young, and I prefer not to post them
+
+# **Coming soon......**
+
+Australia
+
+Africa
+
+Antarctica
