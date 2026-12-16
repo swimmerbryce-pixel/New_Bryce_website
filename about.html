@@ -10,8 +10,6 @@
     nav a { margin-right: 15px; color: #0366d6; text-decoration: none; }
     nav a:hover { text-decoration: underline; }
     img { max-width: 100%; height: auto; display: block; margin: 10px 0; border-radius: 4px; }
-    figure { margin: 20px 0; }
-    figcaption { font-size: 0.95em; color: #555; }
     .visited { color: #0366d6; font-weight: bold; }
   </style>
 </head>
@@ -25,99 +23,11 @@
 
 <h1>Photography and Travel</h1>
 
-<p>The list below shows which countries I have been to so far. I have been to countries on four continents. My goal is to visit Africa, Australia, and Antarctica before I am 30, so I can say I have been to every continent on the globe.</p>
+<p>The map below shows which countries I have been to so far. I have been to countries on four continents. My goal is to visit Africa, Australia, and Antarctica before I am 30, so I can say I have been to every continent on the globe.</p>
 
-<p>Countries I have visited are marked in <span class="visited">blue</span>. Countries I have not visited yet are not marked.</p>
+<p>Countries I have visited are marked in <span class="visited">blue</span>. Countries I have not visited yet are light gray. Hover over a country to see its name, and scroll to zoom.</p>
 
-<h2>North America</h2>
-<p><strong>Countries:</strong> <span class="visited">United States, Canada, and Costa Rica</span></p>
+<div id="map" style="width: 100%; height: 500px; margin: 20px 0;"></div>
 
-<ol>
-  <li>
-    <p>Sequoia Kings National Park, California. This was from one of many trips to California in 2022.</p>
-    <img src="images/IMG_5798.jpeg" alt="Sequoia Kings National Park, California">
-  </li>
-  <li>
-    <p>Rocky Mountain National Park, Colorado (Practically in our own backyard!)</p>
-    <img src="images/IMG_0453.jpeg" alt="Rocky Mountain National Park, Colorado">
-  </li>
-  <li>
-    <p>Yellowstone Falls, Yellowstone National Park, Wyoming. This was taken during a trip to the Grand Tetons and Yellowstone with one of my good friends in 2026.</p>
-    <img src="images/IMG_1940-2.JPG" alt="Yellowstone Falls, Wyoming">
-  </li>
-  <li>
-    <p>Going to the Sun Road, Glacier National Park, Montana. This was taken during a bike touring trip through Glacier National Park and up into Canada in 2023.</p>
-    <img src="images/GPTempDownload-2.JPG" alt="Going to the Sun Road, Glacier National Park">
-  </li>
-  <li>
-    <p>Rockies, Colorado. This was taken while hiking Grey's and Torrey's Peaks in summer of 2026.</p>
-    <img src="images/IMG_9189.JPG" alt="Rockies, Colorado">
-  </li>
-</ol>
-
-<h2>South America</h2>
-<p><strong>Countries:</strong> <span class="visited">Chile and Argentina</span></p>
-
-<ol>
-  <li>
-    <p>Glacier Calleguo, Aysén, Chile. Shot while backpacking in Chile, 2024.</p>
-    <img src="images/IMG_5697.jpeg" alt="Glacier in Aysén, Chile">
-  </li>
-  <li>
-    <p>Icefield, Chile. The view from 1000 yards from our campsite. At night, one could hear the glacier moving and cracking down the mountain.</p>
-    <img src="images/IMG_5832.jpeg" alt="Icefield in Chile">
-  </li>
-  <li>
-    <p>Chile Chico, Chile. A waterfall near Chile Chico.</p>
-    <img src="images/IMG_5465.jpeg" alt="Waterfall near Chile Chico">
-  </li>
-  <li>
-    <p>Marble Caves in Puerto Guadal. One of many photos from the marble caves in Chile.</p>
-    <img src="images/GPTempDownload-3.JPG" alt="Marble Caves in Puerto Guadal">
-  </li>
-  <li>
-    <p>Border of Chile and Argentina, Patagonia National Park. Shot while working on a transect for Guanaco in Valley Chacabuco, Patagonia National Park.</p>
-    <img src="images/IMG_6134.jpeg" alt="Border of Chile and Argentina">
-  </li>
-</ol>
-
-<h2>Europe</h2>
-<p><strong>Countries:</strong> <span class="visited">Spain, France, and Iceland</span></p>
-
-<ol>
-  <li>
-    <p>Barcelona, Spain. This was taken on a solo backpacking trip from Barcelona, Spain to Paris, France, 2026.</p>
-    <img src="images/IMG_7752.JPG" alt="Barcelona, Spain">
-  </li>
-  <li>
-    <p>Notre Dame, Paris, France. This was taken on a solo backpacking trip from Barcelona, Spain to Paris, France, 2026.</p>
-    <img src="images/IMG_8387.JPG" alt="Notre Dame, Paris">
-  </li>
-  <li>
-    <p>La Sagrada Família, Barcelona, Spain. This was taken on a solo backpacking trip from Barcelona, Spain to Paris, France, 2026.</p>
-    <img src="images/IMG_8099.JPG" alt="La Sagrada Família, Barcelona">
-  </li>
-  <li>
-    <p>Iceland. Taken on a backpacking trip through Iceland with my parents.</p>
-    <img src="images/IMG_3039.JPG" alt="Iceland">
-  </li>
-  <li>
-    <p>Arc de Triomphe, Paris. This was taken on a solo backpacking trip from Barcelona, Spain to Paris, France, 2026.</p>
-    <img src="images/IMG_1033.jpeg" alt="Arc de Triomphe, Paris">
-  </li>
-</ol>
-
-<h2>Asia</h2>
-<p><strong>Countries:</strong> <span class="visited">Kazakhstan</span></p>
-
-<p>I was born in Kazakhstan and came to America when I was young. The only pictures I have are from when I was very young, and I prefer not to post them.</p>
-
-<h2>Coming Soon</h2>
-<ul>
-  <li>Australia</li>
-  <li>Africa</li>
-  <li>Antarctica</li>
-</ul>
-
-</body>
-</html>
+<script src="https://code.highcharts.com/maps/highmaps.js"></script>
+<script
